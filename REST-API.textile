@@ -3,12 +3,12 @@
 
 post - create new one
 
-/profile/<uid>
+/profile/_uid_
 get 
 post - update info
 delete
 
-/profile/<uid>/is_nearby
+/profile/_uid_/is_nearby
 get 
 
 /login
