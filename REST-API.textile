@@ -1,5 +1,4 @@
 **REST**
-
 /profile
 
 post - create new one
@@ -8,6 +7,9 @@ post - create new one
 get 
 post - update info
 delete
+
+/profile/<uid>/is_nearby
+get 
 
 /login
 post
