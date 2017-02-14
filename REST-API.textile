@@ -1,0 +1,31 @@
+**REST**
+
+/profile
+
+post - create new one
+
+/profile/<uid>
+get 
+post - update info
+delete
+
+/login
+post
+
+/logout
+post
+
+/message
+post - write msg to user(s)
+
+/request
+post: notify other users
+get: all users nearby
+
+**websocket notify api:**
+
+client - > server:
+"update": geolocation
+
+server -> client:
+"newmatch": location
